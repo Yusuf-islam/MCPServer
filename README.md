@@ -157,4 +157,4 @@ MCPServer-v1/
 
 ## Lisans
 
-Bu bölümü projenizin lisansına göre doldurun (ör. MIT).
+Bu bölüm doldurulacaktır.

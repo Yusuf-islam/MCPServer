@@ -16,7 +16,7 @@ builder.Configuration.Sources.Clear();
 builder.Configuration
     .SetBasePath(AppContext.BaseDirectory)
     .AddJsonFile("appsettings.json", optional: true, reloadOnChange: true)
-    .AddUserSecrets<Program>()
+    .AddUserSecrets<Program>(optional:true)
     .AddEnvironmentVariables();
 
 var baseUrl = builder.Configuration["CurrencyInfo:BaseUrl"];

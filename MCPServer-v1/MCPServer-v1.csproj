@@ -6,6 +6,7 @@
     <RootNamespace>MCPServer_v1</RootNamespace>
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
+    <UserSecretsId>e63e2211-0835-4fc6-b9b8-9911f969c494</UserSecretsId>
   </PropertyGroup>
 
   <ItemGroup>

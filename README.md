@@ -61,8 +61,6 @@ Yapılandırma kaynakları şu sırayla okunur (sonraki kaynak öncekini ezer):
 }
 ```
 
-> ⚠️ **API anahtarınızı asla repoya commit etmeyin.** Gerçek anahtarı `appsettings.json` içine yazmak yerine user secrets veya ortam değişkeni kullanın.
-
 ### API anahtarını ortam değişkeniyle verme
 
 İç içe anahtarlarda `:` yerine `__` (çift alt çizgi) kullanılır:

@@ -155,4 +155,4 @@ MCPServer-v1/
 
 ## Lisans
 
-Bu bölüm doldurulacaktır.
+MIT
